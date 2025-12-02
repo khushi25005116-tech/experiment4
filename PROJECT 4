@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Non-Profit Organization</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+        header { background: #2c3e50; color: white; padding: 20px; text-align: center; }
+        nav { background: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .section { width: 90%; margin: auto; padding: 20px; background: white; margin-top: 20px; border-radius: 8px; }
+        h2 { color: #2c3e50; }
+        .event, .volunteer { padding: 10px; background: #ecf0f1; margin: 10px 0; border-radius: 6px; }
+        .btn { display: inline-block; padding: 10px 15px; background: #2c3e50; color: white; text-decoration: none; border-radius: 5px; margin-top: 10px; }
+        footer { background: #2c3e50; color: white; text-align: center; padding: 15px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Helping Hands Non-Profit</h1>
+</header>
+
+<nav>
+    <a href="#mission">Mission</a>
+    <a href="#events">Events</a>
+    <a href="#donate">Donate</a>
+    <a href="#volunteer">Volunteer</a>
+</nav>
+
+<div class="section" id="mission">
+    <h2>Our Mission</h2>
+    <p>We aim to support underprivileged communities by providing education, food, and shelter. Our mission is to bring hope and opportunities to those in need.</p>
+</div>
+
+<div class="section" id="events">
+    <h2>Upcoming Events</h2>
+    <div class="event">
+        <h3>Food Drive</h3>
+        <p>Date: 25 December 2025</p>
+        <p>Help us collect and distribute food to families in need.</p>
+    </div>
+    <div class="event">
+        <h3>Community Clean-Up</h3>
+        <p>Date: 5 January 2026</p>
+        <p>Join us to make our environment cleaner and greener.</p>
+    </div>
+</div>
+
+<div class="section" id="donate">
+    <h2>Donation Options</h2>
+    <p>Your support helps us change lives. Choose any amount to donate:</p>
+    <a href="#" class="btn">Donate ₹100</a>
+    <a href="#" class="btn">Donate ₹500</a>
+    <a href="#" class="btn">Donate ₹1000</a>
+</div>
+
+<div class="section" id="volunteer">
+    <h2>Volunteer Opportunities</h2>
+    <div class="volunteer">
+        <h3>Teaching Children</h3>
+        <p>Help kids learn basic subjects and life skills.</p>
+    </div>
+    <div class="volunteer">
+        <h3>Event Coordination</h3>
+        <p>Assist in planning and managing non-profit events.</p>
+    </div>
+    <a href="#" class="btn">Sign Up to Volunteer</a>
+</div>
+
+<footer>
+    <p>&copy; 2025 Helping Hands Non-Profit | All Rights Reserved</p>
+</footer>
+
+</body>
